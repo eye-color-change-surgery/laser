@@ -25,6 +25,11 @@ These research frameworks include proposed concepts requiring independent valida
 - [Lumineyes scientific research compendium](https://mylumineyes.com/research/compendium/)
 - [Research library](https://mylumineyes.com/research/research-library/): publication records and DOI references.
 
+
+### Executable research supplement
+
+- [SSMM v9 — Python figure reproducibility](ssmm-v9/README.md): original script for Figures 6–9, dependencies and instructions.
+
 ## Digital iris tools
 
 - [Eye Color Simulator](https://mylumineyes.com/eye-color-simulator/): visual exploration of iris color appearance.
